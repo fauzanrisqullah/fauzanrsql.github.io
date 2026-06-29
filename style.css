@@ -88,6 +88,7 @@ ul { list-style: none; }
 /* ---------- Hero ---------- */
 .hero { padding: clamp(64px, 12vw, 130px) 0 clamp(56px, 9vw, 110px); }
 .hero__inner { display: grid; grid-template-columns: 1.15fr .85fr; gap: 56px; align-items: center; }
+.hero__inner > * { min-width: 0; } /* allow grid items to shrink below content width (prevents mobile horizontal overflow) */
 .hero__eyebrow { font-family: var(--mono); color: var(--accent); font-size: .95rem; margin-bottom: 18px; }
 .hero__name { font-size: clamp(2.6rem, 6vw, 4.3rem); line-height: 1.04; letter-spacing: -2px; color: var(--ink); font-weight: 800; }
 .hero__tagline { font-size: clamp(.89rem, 3.6vw, 1.2rem); line-height: 1.1; letter-spacing: -1px; color: var(--ink-faint); font-weight: 700; margin-top: 6px; }
@@ -104,7 +105,7 @@ ul { list-style: none; }
 /* Code card */
 .hero__card { display: flex; justify-content: center; }
 .codecard {
-  width: 100%; max-width: 420px; background: #0f1420; border-radius: var(--radius);
+  width: 100%; min-width: 0; max-width: 420px; background: #0f1420; border-radius: var(--radius);
   box-shadow: var(--shadow-lg); overflow: hidden; border: 1px solid #1b2233;
 }
 .codecard__bar { display: flex; gap: 7px; padding: 14px 16px; background: #161c2b; }
